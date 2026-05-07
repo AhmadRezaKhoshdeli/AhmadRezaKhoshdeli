@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm AhmadReza Khoshdeli 👋
 
-<!--
-**AhmadRezaKhoshdeli/AhmadRezaKhoshdeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on building my skills for real-world projects
+- 🌱 I’m currently learning **PHP**, **Three.js**, and **React**
+- 🤔 I’m looking for help with advanced React patterns
+- ⚡ Fun fact: I’m from Iran 🇮🇷, passionate about programming, and love turning ideas into real digital products.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Programming languages I know
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50">
+</div>
+
+---
+
+## 📚 I’m currently learning
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="50" height="50">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" alt="Three.js" width="50" height="50">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50">
+</div>
+
+---
+
+⭐ *I love learning, building, and growing step by step. Let's connect and make something useful!*
