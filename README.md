@@ -1,28 +1,30 @@
-<h1 align="center">Hi there, I'm AhmadReza Khoshdeli 👋</h1>
 
-- 🔭 I’m currently working on building my skills for real-world projects
-- 🌱 I’m currently learning **PHP**, **Three.js**, and **React**
-- ⚡ Fun fact: I’m from Iran 🇮🇷, passionate about programming, and love turning ideas into real digital products.
+# Hi, I'm AhmadReza 👋
+
+I'm interested in software development and building things with code.
+
+### 💻 Programming & Technologies
+
+![Technologies](https://skillicons.dev/icons?i=python,php,laravel,js,react,threejs,mysql)
+
+### 📚 Currently Learning
+
+- PHP and Laravel for backend development
+- JavaScript and React for frontend development
+- Three.js for 3D web experiences
+
+### 🛠️ Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
+
+### 🎯 Interests
+
+- Backend Development
+- Artificial Intelligence
+- Web Development
+- Open Source Projects
+- Software Engineering
 
 ---
 
-## 💻 Programming languages I know
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="50" height="50">
-</div>
-
----
-
-## 📚 I’m currently learning
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="50" height="50">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel" width="50" height="50">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" alt="Three.js" width="50" height="50">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" height="50">
-</div>
-
----
-
-⭐ *I love learning, building, and growing step by step. Let's connect and make something useful!*
+*Learning by building.*
